@@ -1,0 +1,7 @@
+.env.local
+.mcp.json
+.next/
+node_modules/
+zoho-projects-mcp/
+*.tsbuildinfo
+.claude/settings.local.json

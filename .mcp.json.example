@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zoho-projects": {
+      "type": "http",
+      "url": "https://YOUR_PORTAL.zohomcp.com/mcp/YOUR_TOKEN/message"
+    }
+  }
+}
